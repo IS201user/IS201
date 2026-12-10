@@ -1,0 +1,172 @@
+/* Stylesheet for the disc golf page (written from scratch, no Bootstrap) */
+
+* {
+    box-sizing: border-box;   /* padding is included in an element's width */
+}
+
+html {
+    scroll-behavior: smooth;  /* glide to a section when an anchor link is clicked */
+}
+
+/* Custom background color, main font, and main text color */
+body {
+    margin: 0;
+    background-color: #e8f1e4;
+    color: #23301f;
+    font-family: Verdana, Geneva, sans-serif;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #1f5c32;
+    line-height: 1.25;
+}
+
+h2 {
+    margin-top: 0;
+    border-bottom: 3px solid #f2a900;
+    padding-bottom: 6px;
+}
+
+a {
+    color: #1f5c32;
+}
+
+img {
+    display: block;
+    max-width: 100%;          /* images shrink to fit small screens */
+    height: auto;
+    border-radius: 10px;
+}
+
+/* ---------- Top navigation bar ---------- */
+.top-bar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 24px;
+    padding: 12px;
+    background-color: #1f5c32;
+}
+
+.top-bar a {
+    color: #ffffff;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.top-bar a:hover {
+    color: #f2a900;
+}
+
+/* ---------- Page title area ---------- */
+.banner {
+    max-width: 900px;
+    margin: 0 auto;           /* "auto" left and right centers the block */
+    padding: 24px 16px 0;
+    text-align: center;
+}
+
+.banner h1 {
+    font-size: 2.4rem;
+    margin: 0 0 8px;
+}
+
+.banner img {
+    width: 100%;
+}
+
+/* ---------- Content blocks ---------- */
+.content {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 16px;
+}
+
+/* Each section is a white "card" */
+.card {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 24px;
+    margin: 24px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+}
+
+/* Table of contents */
+.toc {
+    border-left: 8px solid #f2a900;
+}
+
+/* Boxes for disc types and throws, arranged in a grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));  /* as many columns as fit */
+    gap: 16px;
+}
+
+.box {
+    background-color: #f4f8f1;
+    border-top: 5px solid #1f5c32;
+    border-radius: 8px;
+    padding: 0 16px;
+}
+
+.photo {
+    margin-top: 16px;
+}
+
+.photo img {
+    margin: 0 auto;
+}
+
+.caption {
+    color: #5a6b55;
+    font-size: 0.85rem;
+    font-style: italic;
+    text-align: center;
+}
+
+/* ---------- YouTube video ---------- */
+.video {
+    width: 100%;
+    aspect-ratio: 16 / 9;     /* keeps the video widescreen at any size */
+    border: 0;
+}
+
+/* ---------- Tableau chart ---------- */
+/* The chart has a fixed width, so small screens can scroll it sideways */
+.chart-scroll {
+    overflow-x: auto;
+}
+
+.chart-scroll iframe {
+    display: block;
+    width: 1060px;
+    height: 820px;
+    margin: 0 auto;
+    border: 0;
+}
+
+/* The chart section is wider than the others so the chart fits on a desktop */
+.wide {
+    max-width: 1110px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.footer {
+    text-align: center;
+    padding: 16px;
+}
+
+/* ---------- Phones ---------- */
+@media (max-width: 600px) {
+    .banner h1 {
+        font-size: 1.8rem;
+    }
+
+    .card {
+        padding: 16px;
+    }
+}
